@@ -1,1 +1,37 @@
-Welcome to the ShennongDefinitely wiki!sssss
+## 数据结构和算法
+
+什么是数据结构 ？
+
+数据结构是计算机存储、组织数据的方式。数据结构是指相互之间存在一种或多种特定关系的数据元素的集合。通常情况下，精心选择的数据结构可以带来更高的运行或者存储效率。数据结构往往同高效的检索算法和索引技术有关。说白了就是数据在内存中的一种排列形式 ！
+
+<img width="771" alt="image" src="https://user-images.githubusercontent.com/18325280/188297551-2b416ddb-0047-4928-896b-f58275a6ffbc.png">
+
+什么是算法 ？
+
+- 算法即用于解决特定问题的一系列的执行步骤; 比如加法运算就可以认为是一种算法
+
+如何评判一个算法的优劣？
+
+`正确性、可读性、健壮性`(对不合理输入的反应能力和处理能力)
+`时间复杂度`：估算程序指令执行次数(执行时间)
+`空间复杂度`：估算所需占用的存储空间
+
+学习算法最好的方式就是使用 Java
+
+- 第一个Java 项目Hello world!
+
+```
+
+//java中把函数称之为方法，且先有类才能有方法
+
+public class Main {
+    
+    public static void main(String[] args) {
+        
+        System.out.println("Hello world!");
+        
+    }
+
+}
+
+```
